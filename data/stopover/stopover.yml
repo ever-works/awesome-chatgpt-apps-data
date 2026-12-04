@@ -1,0 +1,13 @@
+name: "Stopover"
+description: "ChatGPT app for planning multi-city trips. Finds the cheapest order and dates to visit several cities, with flights or trains for each leg and booking links. Free to use."
+source_url: "https://chatgpt.com/plugins/plugin_asdk_app_6afe3c31cab48191ac47beba0149289e"
+category: "Partner Apps"
+tags:
+  - "Partner Apps"
+  - "Travel"
+  - "Flights"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/flystopover.com.ico"
+markdown: "## Overview\n\nStopover is a ChatGPT app for planning trips through several cities. Give it a home city, the cities you want to see and a date window, and it prices every order of the cities, then returns the cheapest order, the dates, and the flight or train for each leg with a link to book it.\n\n## Features\n\n- Finds the cheapest order to visit 2 to 7 cities\n- Picks dates inside your window and nights in each city\n- Flights, trains and buses between cities\n- Booking links for each leg (booking happens on the airline or booking site)\n\n## Pricing\n\nFree to plan. Optional paid passes on flystopover.com add Google Flights prices.\n\n## Links\n\n- ChatGPT app: <https://chatgpt.com/plugins/plugin_asdk_app_6afe3c31cab48191ac47beba0149289e>\n- Website: <https://flystopover.com>\n"
+brand: "Stopover"
+updated_at: "2026-12-04 23:30"
