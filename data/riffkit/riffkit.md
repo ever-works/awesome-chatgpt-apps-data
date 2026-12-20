@@ -1,6 +1,6 @@
 ## Overview
 
-Riffkit is a ChatGPT app for changing what is in a short video. Give it a clip you have and name one change, such as the outfit, the person, the place or the product, and it renders the clip again with the same shots, cuts and timing. It can also start from a TikTok link and turn it into a new video for your product, or make a short vertical video from a written idea.
+Riffkit is a ChatGPT app for changing what is in a short video. Give it a clip you have and name one change, such as the outfit, the person, the place or the product, and it renders the clip again with the same shots, cuts and timing. It can also start from a TikTok link and make a new video for your product on the same structure, or make a short vertical video from a written idea. Its terms require the written consent of every real person shown or replaced in a video.
 
 ## Features
 
@@ -12,10 +12,11 @@ Riffkit is a ChatGPT app for changing what is in a short video. Give it a clip y
 
 ## Pricing
 
-Free to sign up, no card needed. Videos use credits; paid plans are at https://riffkit.ai/pricing.
+Free to sign up, no card needed. Videos use credits; paid plans start at $15 a month, or $12 a month billed yearly.
 
 ## Links
 
 - ChatGPT app: <https://chatgpt.com/plugins/plugin_asdk_app_6ac1d83b7c0081918475085dec6634c5>
-- Website: <https://riffkit.ai/?utm_source=chatgpt-apps-ever-works&utm_medium=directory>
+- Website: <https://riffkit.ai/>
+- Pricing: <https://riffkit.ai/pricing>
 - MCP server: `https://mcp.riffkit.ai/mcp`
