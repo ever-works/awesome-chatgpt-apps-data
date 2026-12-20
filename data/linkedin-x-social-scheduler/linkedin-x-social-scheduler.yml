@@ -1,8 +1,8 @@
 name: LinkedIn & X Social Scheduler
 description: >-
   LinkedIn & X Social Scheduler (Chime Scheduler) is a ChatGPT app that writes,
-  schedules and publishes posts on your own LinkedIn, X, YouTube, Pinterest,
-  Bluesky, Mastodon and 9 other profiles and channels, straight from the chat.
+  schedules and publishes posts on your own LinkedIn, X, Facebook Page, Instagram,
+  Threads, YouTube, Pinterest and 11 other profiles and channels, straight from the chat.
 source_url: https://schedule.getchime.co/
 category: Community Apps
 tags:
@@ -18,7 +18,7 @@ markdown: |-
   ## Features
 
   - Schedule, publish, edit and cancel posts from the chat
-  - Works with LinkedIn, X, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy
+  - Works with LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Bluesky, Mastodon, Google Business Profile, WordPress, Hashnode, Dev.to, Telegram, Slack, Discord, Nostr and Lemmy
   - X threads, images and video
   - Times in your own time zone, with a list of what is scheduled
   - The same account also works in Claude and other AI apps through the MCP server <https://schedule.getchime.co/mcp>
