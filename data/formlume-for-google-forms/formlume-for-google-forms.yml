@@ -1,0 +1,16 @@
+name: "Formlume for Google Forms"
+description: "Formlume is a ChatGPT and Claude app that creates Google Forms and graded quizzes in your own Google account from a plain-language request, then charts the responses in the chat. Free for 3 new forms a month; Pro is $6 a month. It is independent and not affiliated with Google."
+source_url: "https://chatgpt.com/plugins/plugin_asdk_app_6ae97f8f0f34819198577560dad10fa4"
+category: "Community Apps"
+tags:
+  - "Form Builder"
+  - "Surveys"
+  - "Quizzes"
+  - "Education"
+  - "Form Analysis"
+  - "Productivity"
+  - "Free Plan"
+featured: false
+markdown: "## Overview\n\nFormlume turns a request in ChatGPT or Claude into a real Google Form in your own Google account: a survey, a sign-up sheet, a feedback form or a graded quiz with answer keys, points, sections and branching. When responses come in, it sums up the answers with totals and charts in the chat. It asks Google only for access to the files it creates (the drive.file permission) and your email address. Formlume is an independent product by Pratik Poddar and is not affiliated with Google.\n\n## Features\n\n- Question types: short answer, paragraph, multiple choice, checkboxes, dropdown, linear scale, rating, date, time and grids\n- Add, replace or remove questions; publish, close or reopen a form\n- Read individual responses and summarize them with charts\n- Also works in Claude as a custom connector\n\n## Pricing\n\nFreemium. Free for 3 new forms a month; Pro is $6 a month or $49 a year, with a 7-day free trial.\n\n## Links\n\n- ChatGPT app: <https://chatgpt.com/plugins/plugin_asdk_app_6ae97f8f0f34819198577560dad10fa4>\n- Website: <https://forms.pratikpoddar.in/>\n- MCP server: `https://forms.pratikpoddar.in/mcp`\n"
+brand: "Formlume"
+updated_at: "2026-12-19 09:19"
