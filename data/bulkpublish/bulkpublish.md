@@ -11,7 +11,7 @@
 
 ## Pricing
 
-Free plan with three connected accounts and 30 posts a month. Paid plans add more accounts and posts.
+Free plan with three connected accounts and 30 posts a month, one a day; posts to X need separate credits. Paid plans add more accounts and posts.
 
 ## Links
 

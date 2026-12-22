@@ -1,9 +1,9 @@
 name: BulkPublish
 description: >-
-  BulkPublish (https://www.bulkpublish.com) is a ChatGPT app that drafts, schedules
+  BulkPublish is a ChatGPT app that drafts, schedules
   and publishes social media posts to your own accounts on 15 networks, and reads
   their analytics, from the chat.
-source_url: https://www.bulkpublish.com
+source_url: https://chatgpt.com/plugins/plugin_asdk_app_6aa1e36d0a108191b38d12b95e3d5568
 category: Community Apps
 tags:
   - social-media-publishing
@@ -24,7 +24,7 @@ markdown: |-
 
   ## Pricing
 
-  Free plan with three connected accounts and 30 posts a month. Paid plans add more accounts and posts.
+  Free plan with three connected accounts and 30 posts a month, one a day; posts to X need separate credits. Paid plans add more accounts and posts.
 
   ## Links
 
