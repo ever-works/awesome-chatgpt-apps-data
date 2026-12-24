@@ -1,0 +1,12 @@
+name: "Autotouch AI"
+description: "AI-first B2B sales engagement platform connecting to ChatGPT and Claude via remote MCP for account discovery, deep research, email/LinkedIn sequencing, parallel dialing, and 2-way HubSpot & Attio CRM sync."
+source_url: "https://www.autotouch.ai"
+category: "Community Apps"
+tags:
+  - ai-powered
+  - api
+  - cloud
+  - paid
+  - enterprise
+icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
+markdown: "Autotouch AI is an AI-first outbound sales engagement platform built for B2B revenue teams. It brings together Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel Email and LinkedIn sequences, a 6-line AI-native Parallel & Power Dialer, a Unified Inbox, 2-way Attio and HubSpot CRM sync, and a Connected Apps MCP server while keeping reps in full control before any message goes out.\n\n### Key Capabilities\n- **Research Tables & Waterfall Enrichment**: Discovers target accounts and decision-makers, runs deep account research, and enriches verified emails and mobile numbers across 5 providers.\n- **Multichannel Sequencing & Unified Inbox**: Coordinates personalized Email and LinkedIn sequences with human-in-the-loop review before messages are sent.\n- **6-Line Parallel & Power Dialer**: Built-in AI-native parallel and power dialing for B2B outbound calling teams.\n- **2-Way CRM Sync**: Native two-way sync with HubSpot and Attio so accounts, contacts, and outbound activity stay aligned.\n- **Connected Apps MCP**: Connect Autotouch AI directly to ChatGPT, Claude, and other MCP clients via `https://app.autotouch.ai/api/connected-apps/mcp`.\n\n### Pricing\n- **Free Trial**: Try free with 50 credits and a live interactive demo on the homepage.\n- **Starter**: $299/month (1 seat, no seat minimum, 5,000 credits).\n- **Growth**: From $599/month (2 seats, 12,000 credits); Enterprise custom.\n\n### Links\n- [Website](https://www.autotouch.ai)\n- [Docs](https://www.autotouch.ai/docs)\n- [MCP Setup Guide](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)\n- [Parallel Dialer](https://www.autotouch.ai/product/parallel-dialer)\n- [GitHub MCP Repo](https://github.com/Autotouch-AI/autotouch-mcp)\n- [LinkedIn](https://www.linkedin.com/company/autotouch-ai/)\n"
