@@ -1,0 +1,12 @@
+name: "FindCheaperUAE"
+description: "Compares the price of the same product across 94 UAE online stores from ChatGPT, with stock, delivery, price history, deals and promo codes. Free, no account."
+source_url: "https://findcheaperuae.com/"
+category: "Community Apps"
+tags:
+  - "ai-powered"
+  - "free"
+  - "e-commerce"
+  - "grocery"
+icon_url: "https://findcheaperuae.com/icon-512.png"
+markdown: "FindCheaperUAE is a ChatGPT app that compares the price of the same product across 94 online stores in the UAE, among them noon, Amazon.ae, Lulu, Sharaf DG and Union Coop.\n\n### Key Capabilities\n- **Search**: Finds products across the stores, by name or barcode.\n- **Compare**: Lists every store that sells one product, with price, stock and delivery.\n- **Best deal**: Works out the lowest total for a product, delivery included.\n- **Price history**: Shows how a product's price moved at each store that has a history.\n- **Deals and promo codes**: Today's lowest prices by category or store, and current codes.\n\n### Good to know\n- The UAE only, prices in AED.\n- Read-only: it buys nothing. A purchase is made on the store's own site.\n- Free, no account. The site earns a commission from some store links; results are ordered by price.\n\n### Links\n- [Website](https://findcheaperuae.com/)\n- [How it works with AI assistants](https://findcheaperuae.com/ai.html)\n- [In ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1aff0a8a9081918253e709e2449c28)\n"
+updated_at: "2026-12-26 14:39"
