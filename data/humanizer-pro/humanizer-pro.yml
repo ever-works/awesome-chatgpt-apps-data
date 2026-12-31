@@ -1,0 +1,11 @@
+name: "Humanizer PRO"
+description: "ChatGPT app that rewrites AI-assisted drafts in an Everyday, Formal or SEO mode, compares two drafts and flags changed numbers or missing phrases. It runs on a hosted MCP server and needs a Humanizer PRO account."
+source_url: "https://texthumanizer.pro"
+category: "Community Apps"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "text-rewriting"
+featured: false
+markdown: "## Overview\n\nHumanizer PRO rewrites drafts made with ChatGPT, Claude or Gemini into more natural wording. The ChatGPT app connects to a hosted MCP server and works with the same account as the website. It is made by Khadin Akbar and is not affiliated with humanizer.pro or humanizerpro.ai.\n\n## Features\n\n- Rewrites a draft in Everyday, Formal or SEO mode\n- Compares two drafts and flags changed numbers or missing phrases\n- Shows an estimated AI score, which its maker says is not proof of who wrote a text\n- Shows the remaining word balance before a rewrite\n\n## Pricing\n\nA free account includes 500 words, one time, with no card. Paid plans start at $9.99 a month for 25,000 words.\n\n## Links\n\n- Website: <https://texthumanizer.pro>\n- ChatGPT listing: <https://chatgpt.com/plugins/plugin_asdk_app_6b16af91509c8191b5b81742c9d37b3d>\n- Pricing: <https://texthumanizer.pro/pricing>\n"
+updated_at: "2026-12-31 08:12"
